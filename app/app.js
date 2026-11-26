@@ -22,8 +22,9 @@ const P = Object.assign({
   model: null, len: 5, aspect: "16:9", quality: "medium", grid: 1,
   subjects: [], picks: {}, prompt: "", edited: false,
   qualityMP: { low: 0.3, medium: 0.6, high: 1.0 },
-  steps: null, seedMode: "random", seed: 48213, sound: true, realism: true, loras: [],
+  steps: null, seedMode: "random", seed: 48213, sound: true, realismOn: false, loras: [],
 }, readPrefs());
+delete P.realism; // the old setting, which was on by default
 
 function readPrefs() {
   try { return JSON.parse(localStorage.getItem(PREFS_KEY)) || {}; } catch { return {}; }
@@ -666,7 +667,7 @@ async function generate() {
       loras: P.loras.filter((l) => (S.opt.loras || []).includes(l.name)),
       sound: P.sound, sampler: null, scheduler: null,
     };
-    if (S.opt.realism?.file) settings.realism = { on: !!P.realism, strength: S.opt.realism.strength };
+    if (S.opt.realism?.file) settings.realism = { on: !!P.realismOn, strength: S.opt.realism.strength };
     const body = { kind: "video", prompt, client_id: CLIENT, settings };
     if (pictures.length) body.pictures = pictures;
     const { clip } = await api("POST", "/mmflow/api/generate", body);
@@ -919,7 +920,7 @@ function setVideo(body) {
   const sound = h("input", { type: "checkbox", checked: P.sound, onchange: () => { P.sound = sound.checked; savePrefs(); } });
   body.append(line("Sound", sound, h("span", { class: "hint", text: "Off saves the video without sound." })));
   if (S.opt?.realism?.file) {
-    const real = h("input", { type: "checkbox", checked: P.realism, onchange: () => { P.realism = real.checked; savePrefs(); } });
+    const real = h("input", { type: "checkbox", checked: P.realismOn, onchange: () => { P.realismOn = real.checked; savePrefs(); } });
     body.append(line("Realism LoRA", real, h("span", { class: "hint", text: S.opt.realism.file })));
   }
 
