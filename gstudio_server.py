@@ -184,6 +184,12 @@ async def get_all(request):
     """Everything the page starts with: the library, the subjects, which Vision reference each picture is on this
     pod, and Drive's state. Waits for Drive's copy the first time."""
     await drive.SYNC.ready()
+    if not os.path.exists(data_dir("library.json")) and (drive.SYNC.pulled or not drive.SYNC.usable()):
+        # First start, and Drive had no library either (its copy is in, so nothing there is overwritten): save
+        # the starter library, so the gstudio folder shows up in Drive straight away.
+        async with _lock:
+            if not os.path.exists(data_dir("library.json")):
+                write_json("library.json", defaults())
     return web.json_response({"library": read_library(), "subjects": read_subjects()["subjects"],
                               "refs": read_json("refs.json", {}), "drive": drive.SYNC.view(),
                               "defaults": defaults()})
@@ -340,4 +346,6 @@ def install():
     for method, path, handler in ROUTES:
         routes.route(method, path)(handler)
     routes.static("/comfyui-gstudio/static/", APP_DIR)
-    LOG.info("gstudio: open /comfyui-gstudio")
+    why = drive.problem()
+    LOG.info("gstudio: open /comfyui-gstudio. Google Drive: %s", "off (GDRIVE_FOLDER and GDRIVE_TOKEN aren't set)"
+             if why == "off" else why or "on, folder gstudio")
