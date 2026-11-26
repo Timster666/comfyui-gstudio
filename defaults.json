@@ -1,0 +1,378 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "name": "Action",
+   "multi": false,
+   "choices": [
+    {
+     "name": "Dance",
+     "parts": [
+      "{Subject} dances with energy, spinning and stepping to the beat.",
+      "{Subject} dances slowly and gracefully, arms flowing through the air.",
+      "{Subject} breaks into a playful dance, hips swaying and shoulders bouncing."
+     ],
+     "id": "c3c3a8d5cce"
+    },
+    {
+     "name": "Jump",
+     "parts": [
+      "{Subject} crouches and leaps high into the air, landing lightly.",
+      "{Subject} jumps up and down with excitement.",
+      "{Subject} takes a running jump over a small gap."
+     ],
+     "id": "c3df7e7841b"
+    },
+    {
+     "name": "Run",
+     "parts": [
+      "{Subject} runs towards the camera at full speed.",
+      "{Subject} jogs steadily, breathing in a calm rhythm.",
+      "{Subject} sprints away from the camera, looking back over {their} shoulder."
+     ],
+     "id": "c77583f33f4"
+    },
+    {
+     "name": "Walk",
+     "parts": [
+      "{Subject} walks slowly towards the camera.",
+      "{Subject} strolls along, looking around with curiosity.",
+      "{Subject} walks with confident, purposeful steps."
+     ],
+     "id": "cb6654aa077"
+    },
+    {
+     "name": "Talk",
+     "parts": [
+      "{Subject} talks to the camera, gesturing with {their} hands.",
+      "{Subject} speaks quietly, as if sharing a secret.",
+      "{Subject} laughs mid-sentence while telling a story."
+     ],
+     "id": "c571670f311"
+    },
+    {
+     "name": "Turn around",
+     "parts": [
+      "{Subject} turns around slowly to face the camera.",
+      "{Subject} spins around in surprise."
+     ],
+     "id": "c18b1e813c2"
+    },
+    {
+     "name": "Sit down",
+     "parts": [
+      "{Subject} sits down and leans back, relaxing.",
+      "{Subject} sinks into a chair with a long sigh."
+     ],
+     "id": "c9fee544f32"
+    }
+   ],
+   "id": "kd04f5f17d4"
+  },
+  {
+   "name": "Emotion",
+   "multi": false,
+   "choices": [
+    {
+     "name": "Happy",
+     "parts": [
+      "{Their} face lights up with a broad, joyful smile.",
+      "{Their} eyes shine with happiness and a warm smile."
+     ],
+     "id": "c3563c80bfd"
+    },
+    {
+     "name": "Sad",
+     "parts": [
+      "{Their} eyes glisten with tears, {their} expression heavy with sadness.",
+      "{Their} face is sad and downcast."
+     ],
+     "id": "c4e05d7168c"
+    },
+    {
+     "name": "Angry",
+     "parts": [
+      "{Their} jaw clenches, eyes narrowed in anger.",
+      "{Their} face is red with fury."
+     ],
+     "id": "c18826808c8"
+    },
+    {
+     "name": "Scared",
+     "parts": [
+      "{Their} eyes widen in fear.",
+      "{Their} face is tense and frightened."
+     ],
+     "id": "cdbd00fb9b4"
+    },
+    {
+     "name": "Surprised",
+     "parts": [
+      "{Their} mouth falls open in surprise.",
+      "{Their} eyebrows shoot up in astonishment."
+     ],
+     "id": "cfc5d8fdc54"
+    },
+    {
+     "name": "Calm",
+     "parts": [
+      "{Their} face is calm and relaxed.",
+      "{Their} expression is peaceful and at ease."
+     ],
+     "id": "cb3aa9cd8ff"
+    }
+   ],
+   "id": "k632d4bac7f"
+  },
+  {
+   "name": "Location",
+   "multi": false,
+   "choices": [
+    {
+     "name": "Living room",
+     "parts": [
+      "The scene is a cozy living room with a sofa, soft rugs and warm lamps.",
+      "The setting is a modern living room with large windows and clean furniture."
+     ],
+     "id": "cbc5aba2017"
+    },
+    {
+     "name": "Forest",
+     "parts": [
+      "The scene is a dense green forest with tall trees and ferns.",
+      "The setting is a misty pine forest, light falling through the branches."
+     ],
+     "id": "c4e254c7b01"
+    },
+    {
+     "name": "Beach",
+     "parts": [
+      "The scene is a sandy beach with gentle waves rolling in.",
+      "The setting is a wide tropical beach with palm trees and turquoise water."
+     ],
+     "id": "c59d0e076bc"
+    },
+    {
+     "name": "City street",
+     "parts": [
+      "The scene is a busy city street with cars and people passing by.",
+      "The setting is a quiet city street lined with shops and parked bikes."
+     ],
+     "id": "c6260091513"
+    },
+    {
+     "name": "Kitchen",
+     "parts": [
+      "The scene is a bright home kitchen with wooden counters.",
+      "The setting is a busy restaurant kitchen with steel counters and steam."
+     ],
+     "id": "cdd848671cf"
+    },
+    {
+     "name": "Studio",
+     "parts": [
+      "The background is a plain seamless studio backdrop.",
+      "The setting is a photo studio with softboxes around."
+     ],
+     "id": "c1f307084e9"
+    }
+   ],
+   "id": "kc2fab96b7d"
+  },
+  {
+   "name": "Camera angle",
+   "multi": false,
+   "choices": [
+    {
+     "name": "Wide shot",
+     "parts": [
+      "Wide shot showing the whole scene.",
+      "Wide establishing shot, the subject small in the frame."
+     ],
+     "id": "ccd01bbc1f9"
+    },
+    {
+     "name": "Medium shot",
+     "parts": [
+      "Medium shot from the waist up.",
+      "Medium shot, framed from the hips up."
+     ],
+     "id": "c8b6846b798"
+    },
+    {
+     "name": "Close-up",
+     "parts": [
+      "Close-up on the face.",
+      "Tight close-up, the face filling the frame."
+     ],
+     "id": "c650b8ec647"
+    },
+    {
+     "name": "Low angle",
+     "parts": [
+      "Low angle shot looking up.",
+      "Camera low to the ground, looking up at the subject."
+     ],
+     "id": "c999dc51514"
+    },
+    {
+     "name": "High angle",
+     "parts": [
+      "High angle shot looking down.",
+      "Camera above, looking down on the scene."
+     ],
+     "id": "cafc8bd0dbd"
+    },
+    {
+     "name": "Over the shoulder",
+     "parts": [
+      "Over-the-shoulder shot."
+     ],
+     "id": "c0844e6423c"
+    }
+   ],
+   "id": "k25cc4b80d4"
+  },
+  {
+   "name": "Camera move",
+   "multi": false,
+   "choices": [
+    {
+     "name": "Static",
+     "parts": [
+      "The camera is still, on a tripod.",
+      "Locked-off static camera."
+     ],
+     "id": "c89455a2ef8"
+    },
+    {
+     "name": "Push in",
+     "parts": [
+      "The camera slowly pushes in.",
+      "Slow dolly in towards the subject."
+     ],
+     "id": "cc924aa683a"
+    },
+    {
+     "name": "Pull out",
+     "parts": [
+      "The camera slowly pulls back.",
+      "Slow dolly out, revealing more of the scene."
+     ],
+     "id": "c23377ec2bb"
+    },
+    {
+     "name": "Orbit",
+     "parts": [
+      "The camera orbits slowly around the subject.",
+      "The camera circles around in a smooth arc."
+     ],
+     "id": "cfc2aca75e6"
+    },
+    {
+     "name": "Handheld",
+     "parts": [
+      "Handheld camera with natural, slight shake.",
+      "Shaky handheld camera, documentary style."
+     ],
+     "id": "cd1b969dc59"
+    },
+    {
+     "name": "Tracking",
+     "parts": [
+      "The camera tracks alongside, following the movement.",
+      "The camera follows from behind."
+     ],
+     "id": "c79b82c2a30"
+    }
+   ],
+   "id": "kdbe7a8a328"
+  },
+  {
+   "name": "Lighting",
+   "multi": false,
+   "choices": [
+    {
+     "name": "Daylight",
+     "parts": [
+      "Soft natural daylight.",
+      "Bright midday sunlight."
+     ],
+     "id": "cc3ccbc8b8f"
+    },
+    {
+     "name": "Golden hour",
+     "parts": [
+      "Warm golden hour light, long soft shadows.",
+      "Low evening sun, warm orange glow."
+     ],
+     "id": "c5b66f7350f"
+    },
+    {
+     "name": "Night",
+     "parts": [
+      "Night time, lit by streetlights.",
+      "Dark night scene with moonlight."
+     ],
+     "id": "cbf64310a43"
+    },
+    {
+     "name": "Neon",
+     "parts": [
+      "Colorful neon lighting in pink and blue.",
+      "Neon signs casting colored light."
+     ],
+     "id": "cd28bab9976"
+    },
+    {
+     "name": "Moody",
+     "parts": [
+      "Dark, moody lighting with deep shadows.",
+      "Low-key lighting, one hard light from the side."
+     ],
+     "id": "c56dbbcdeca"
+    }
+   ],
+   "id": "k14fe196b2d"
+  },
+  {
+   "name": "Style",
+   "multi": true,
+   "choices": [
+    {
+     "name": "Cinematic",
+     "parts": [
+      "Cinematic, shallow depth of field, film grain.",
+      "Cinematic look, anamorphic, rich colors."
+     ],
+     "id": "c79aefd78b6"
+    },
+    {
+     "name": "Realistic",
+     "parts": [
+      "Photorealistic, natural colors.",
+      "Realistic, shot on a phone camera."
+     ],
+     "id": "cc789ee8b0f"
+    },
+    {
+     "name": "Vintage film",
+     "parts": [
+      "Vintage 16mm film look, warm faded colors.",
+      "1970s film look with grain and soft focus."
+     ],
+     "id": "cc37fcc4941"
+    },
+    {
+     "name": "Slow motion",
+     "parts": [
+      "In slow motion.",
+      "Smooth slow motion."
+     ],
+     "id": "c8f27625496"
+    }
+   ],
+   "id": "k57deebca2f"
+  }
+ ]
+}
